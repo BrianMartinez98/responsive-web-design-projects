@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mathematics Documentation</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>Mathematics Notes</header>
+      <ul>
+        <li><a class="nav-link" href="#Calculus">Calculus</a></li>
+        <li><a class="nav-link" href="#Linear_Algebra">Linear Algebra</a></li>
+        <li><a class="nav-link" href="#Abstract_Algebra">Abstract Algebra</a></li>
+        <li><a class="nav-link" href="#Topology">Topology</a></li>
+        <li><a class="nav-link" href="#Geometry">Geometry</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="Calculus">
+        <header>Calculus</header>
+        <p>Calculus studies change and accumulation through derivatives and integrals.</p>
+        <p>Differential calculus focuses on rates of change, while integral calculus focuses on total accumulation.</p>
+        <code>f'(x) = lim(h -> 0) (f(x + h) - f(x)) / h</code>
+        <code>∫ f(x) dx</code>
+      </section>
+
+      <section class="main-section" id="Linear_Algebra">
+        <header>Linear Algebra</header>
+        <p>Linear algebra studies vector spaces, matrices, and linear transformations.</p>
+        <p>It is foundational in numerical computation, data science, physics, and optimization.</p>
+        <code>A x = b</code>
+        <code>T(u + v) = T(u) + T(v)</code>
+      </section>
+
+      <section class="main-section" id="Abstract_Algebra">
+        <header>Abstract Algebra</header>
+        <p>Abstract algebra studies structures such as groups, rings, fields, modules, and algebras.</p>
+        <p>Its goal is to understand operations and the rules that preserve structure.</p>
+        <code>(G, *) is a group</code>
+        <code>a(b + c) = ab + ac</code>
+      </section>
+
+      <section class="main-section" id="Topology">
+        <header>Topology</header>
+        <p>Topology studies properties of spaces preserved by continuous deformation.</p>
+        <p>Concepts such as open sets, continuity, compactness, and connectedness are central.</p>
+        <code>U is open if U belongs to τ</code>
+      </section>
+
+      <section class="main-section" id="Geometry">
+        <header>Geometry</header>
+        <p>Geometry studies shapes, distances, angles, curvature, and spatial relationships.</p>
+        <p>Classical Euclidean geometry begins from axioms about points, lines, and planes.</p>
+        <ol>
+          <li>Any two points can be joined by a straight line.</li>
+          <li>Any line segment can be extended indefinitely.</li>
+          <li>A circle can be drawn from a center and radius.</li>
+          <li>All right angles are equal.</li>
+          <li>Parallel behavior is controlled by the fifth postulate.</li>
+        </ol>
+        <code>d(P, Q) = sqrt((x2 - x1)^2 + (y2 - y1)^2)</code>
+      </section>
+    </main>
+  </body>
+</html>

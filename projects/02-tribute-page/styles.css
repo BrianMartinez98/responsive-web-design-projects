@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f3ead7;
+  color: #29251f;
+}
+
+#main {
+  width: min(900px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+#title {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  color: #4a453e;
+  text-align: center;
+  margin: 0 0 2rem;
+}
+
+#img-div {
+  margin: 0 auto 2rem;
+  padding: 1rem;
+  background: #fff8ec;
+  border: 1px solid #d7c7a7;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+#img-caption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #615a50;
+}
+
+#tribute-info {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+#tribute-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #493015;
+  font-weight: 700;
+}

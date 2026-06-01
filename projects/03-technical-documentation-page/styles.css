@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8f8f8;
+  color: #222;
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  padding: 1.5rem;
+  background: #1f2937;
+  color: white;
+  overflow-y: auto;
+}
+
+#navbar header {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+#navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#navbar li + li {
+  margin-top: 0.75rem;
+}
+
+.nav-link {
+  display: block;
+  color: #dce6f3;
+  text-decoration: none;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#main-doc {
+  margin-left: 300px;
+  padding: 2rem;
+  max-width: 900px;
+}
+
+.main-section {
+  margin-bottom: 3rem;
+}
+
+.main-section header {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.main-section p,
+.main-section li {
+  line-height: 1.7;
+}
+
+.main-section code {
+  display: block;
+  font-family: Consolas, monospace;
+  background-color: #ececec;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin: 0.75rem 0;
+}
+
+@media only screen and (max-width: 760px) {
+  #navbar {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  #main-doc {
+    margin-left: 0;
+    padding: 1.25rem;
+  }
+
+  .main-section header {
+    font-size: 1.45rem;
+  }
+}

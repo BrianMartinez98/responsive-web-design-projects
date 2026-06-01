@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #f4f4f4;
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background: #111;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding: 0 2rem;
+  z-index: 10;
+}
+
+#navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#welcome-section {
+  min-height: 100vh;
+  padding: 6rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), linear-gradient(135deg, #1f1f1f, #555);
+  color: white;
+  text-align: center;
+}
+
+#welcome-section h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+#project-section {
+  padding: 5rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.project-tile {
+  background: white;
+  padding: 2rem;
+  border: 1px solid #ddd;
+}
+
+.project-tile a {
+  color: #111;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  #navbar {
+    justify-content: center;
+    padding: 0 1rem;
+    font-size: 0.9rem;
+  }
+
+  #welcome-section h1 {
+    font-size: 2.2rem;
+  }
+}
